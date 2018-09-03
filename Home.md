@@ -1,5 +1,5 @@
 
-## Introduction to Whiteflag
+## Whiteflag: using blockchain to save lives
 
 We believe we can prevent loss of lives in disaster & conflict areas around the globe, that may occur by lack of information.
 
