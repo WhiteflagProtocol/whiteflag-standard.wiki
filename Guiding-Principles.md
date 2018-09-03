@@ -11,6 +11,3 @@ The following principles were used for the design of the protocol:
 * the message formats are fixed to ensure interoperability and a common understanding between the communicating parties
 * the protocol is extensible to allow functionality to be added with backwards compatibility
 * implementation only requires the use of open standards
-
-
-***
