@@ -1,3 +1,6 @@
+## Whiteflag: a Digital Communications Standard
+The Whiteflag Protocol is a standard for a digital communications protocol based on blockchain technology, to provide an open, real-time, reliable communication channel between any or all parties in an armed conflict, without the requirement for a trusted third party or any specific software or system. It is intended to be fast, reliable and accessible by everyone, in addition to internal communications within organisations and in addition to any currently existing but limited communication methods such as flags, physical signs, registers etc. Whiteflag can also be used to communicate information about natural and man-made disasters, thus creating shared situational awareness beyond conflicts.
+
 ## Whiteflag in Practice
 Whiteflag enables entities protected under humanitarian law to make themselves known in real-time to prevent collateral damage and casualties in conflict zones.
 Whiteflag allows organisations to notify others of their planned and ongoing activities, for more effective aid and military deconfliction.
