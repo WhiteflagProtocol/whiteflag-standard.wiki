@@ -1,5 +1,5 @@
 ## Whiteflag Protocol Design Principles
-The following principles were used for the design of the protocol:
+The following principles were used as a guidance for the design of the protocol:
 * the protocol is based on blockchain technology, but is "blockchain-agnostic", i.e. independent of any specific blockchain
 * the protocol is as free and open as the underlying blockchain and internet technologies are: anyone can join at any time without permission from anybody else
 * the working of the protocol does not rely on any third party, i.e. there is no ownership of the network that is created with the protocol and no dependency on specific software or a system
